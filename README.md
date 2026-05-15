@@ -1,6 +1,6 @@
 # 🐳 INT332 — Docker & DevOps Notes
 **Course:** INT332 — Docker → DevOps Virtualisation & Configuration Management  
-**Credits:** 3 | **Semester Notes by:** Bhoomi Jain
+**Credits:** 3 | **Semester Notes by:** Sahil Kumar
 
 ---
 
